@@ -596,6 +596,7 @@ impl SymbolPicker {
         let nothing = |searching| Listing {
             results: Vec::new(),
             searching,
+            answered: Vec::new(),
             errors: Vec::new(),
         };
         if self.scope == Scope::Predictions && lookup.is_empty() {
